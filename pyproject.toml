@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shopping-grpo-win5090"
+version = "0.2.0"
+requires-python = ">=3.11"
+readme = "README.md"
+description = "Windows RTX 5090 32GB Qwen3 shopping-agent SFT and GRPO with TRL"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
